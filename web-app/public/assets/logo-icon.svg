@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 15 168 168">
+  <title>x3D-Print</title>
+  <g transform="translate(22 25)">
+    <!-- Stylized interlocking 3D-printing mark -->
+    <path d="M62 8 C49 8 40 18 40 31 C40 43 48 52 58 62
+             L22 101 C12 112 13 127 24 137 C35 147 50 144 60 134
+             L86 108 L112 134 C122 144 137 147 148 137
+             C159 127 160 112 150 101 L114 62
+             C124 52 132 43 132 31 C132 18 123 8 110 8
+             C98 8 90 16 86 28 C82 16 74 8 62 8Z"
+          fill="none" stroke="#202326" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M40 31 C40 44 51 53 62 63 L86 86 L110 63 C121 53 132 44 132 31"
+          fill="none" stroke="#202326" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M62 63 L86 86 L110 63 M58 62 L24 101 M114 62 L148 101"
+          fill="none" stroke="#d8a15e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M24 101 L58 62 M148 101 L114 62"
+          fill="none" stroke="#202326" stroke-width="8" stroke-linecap="round"/>
+    <path d="M58 62 L86 86 L114 62 L148 101 M24 101 L58 134 L86 108 L114 134 L148 101"
+          fill="none" stroke="#d9a05a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="40" cy="31" rx="10" ry="15" fill="#d45a45"/>
+    <ellipse cx="132" cy="31" rx="10" ry="15" fill="#d45a45"/>
+    <path d="M62 8 Q86 -1 110 8" fill="none" stroke="#202326" stroke-width="9" stroke-linecap="round"/>
+    <path d="M24 101 Q13 114 24 127 M148 101 Q159 114 148 127"
+          fill="none" stroke="#202326" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
